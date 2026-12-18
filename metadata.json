@@ -1,0 +1,6 @@
+{
+  "name": "Sri Anandha Jewelers",
+  "description": "Traditional South Indian bridal gold and temple jewelry platform featuring curated collections, AI bridal stylist, visual jewelry search, heritage quiz rewards, and full checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

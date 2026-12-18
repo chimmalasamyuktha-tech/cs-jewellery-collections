@@ -1,0 +1,26 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "SriAnandhaDynamoDBAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:Query",
+        "dynamodb:Scan",
+        "dynamodb:BatchWriteItem"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:*:*:table/SriAnandha_Users",
+        "arn:aws:dynamodb:*:*:table/SriAnandha_Products",
+        "arn:aws:dynamodb:*:*:table/SriAnandha_Wishlist",
+        "arn:aws:dynamodb:*:*:table/SriAnandha_Cart",
+        "arn:aws:dynamodb:*:*:table/SriAnandha_Orders",
+        "arn:aws:dynamodb:*:*:table/SriAnandha_Coupons"
+      ]
+    }
+  ]
+}
